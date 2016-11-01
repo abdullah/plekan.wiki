@@ -12,6 +12,9 @@ First option via **npm**
 npm i plekan --save
 ```
 
+> Note : You can move to thumbnail folder from node_modules  in your project. 
+> 
+See : thumbnail [path](Options#List) 
 
 Now ready to use :)
 

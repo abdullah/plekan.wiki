@@ -154,7 +154,6 @@ If you have a any idea about **me**, **displayLanguage** ? Check [Concept](Conce
 
 Checkout example on code 
 - [Custom component as vue template](https://github.com/abdullah/plekan/blob/master/src/core/modules/plekanmodule1.vue)
-- [Custom component as HTML template](https://github.com/abdullah/plekan/blob/master/docs/index.html#L39)
 
 
 ___
