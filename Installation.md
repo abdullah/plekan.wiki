@@ -5,6 +5,8 @@ ___
 
 You can install the plekan any way. 
 
+Install then take 3 object of plekan. Checkout objects :  [understand core concept](concept.md)
+
 
 First option via **npm**
 
@@ -18,10 +20,10 @@ With bower **not yet**
 bower i plekan
 ```
 
-With cdn **not yet**
+
 
 ```
-<link rel=stylesheet href="./static/plekan.css">
+<link rel=stylesheet href="path/plekan.css">
 ...
 <script src="path/vue.js"></script>
 <script src="path/plekan.js"></script>
@@ -30,5 +32,6 @@ With cdn **not yet**
 
 Now ready to use :)
 
-İf you use the plugin in html file such as script tag. You can access the global plekan variable
+If you use the plugin in html file such as script tag. You can access the global plekan variable
+
 See more : [Example](example.md)
