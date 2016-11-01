@@ -29,7 +29,7 @@ Then, you can watch every changes via [event](Events).
 
 Via Vue template
 
-**newComponent.vue**
+**custom.vue**
 
 ```
  <template>
@@ -66,6 +66,37 @@ Via Vue template
     }
   }
 </script>
+
+
+/*********************************************/
+
+//Then you can register this component
+
+import Vue from 'vue';
+import {plekan,plekanModules} from './plekan.js';
+
+import customComponent from 'customComponent.vue'
+
+var newComponent = Vue.component('custom',customComponent)
+
+var customComponents = [
+  {
+    info : {
+      "name"      : "custom",
+      "group"     : "custom",
+      "thumbnail"   : "https://vuejs.org/images/logo.png"
+    },
+    component : newComponent 
+  }
+]
+
+Vue.use(plekan,{
+  defaultLanguage : "en",
+  languages : ["en","tr"],
+  modules:plekanModules,
+  customComponents:customComponents,
+})
+
 ```
 
 You need to `plekanComponentMixin` for write custom component. This mixin handles  - when update component html, which language is preview e.g. instead of yourself.
@@ -79,50 +110,45 @@ If you have a any idea about **me**, **displayLanguage** ? Check [Concept](Conce
 
 
 ```
-<script  type="text/x-template" id="customComponentTempate">
-     <div class="custom-component" v-html="_content"></div>
-</script>
-....
+    <script  type="text/x-template" id="custom">
+       <div class="twocloumn" v-html="_content"></div>
+    </script>
+    
+    <script src="//cdnjs.cloudflare.com/ajax/libs/vue/2.0.3/vue.min.js"></script>
+    <script src="plekan.js"></script>
+    <script src="plekanmodules.js"></script>
+    <script>
 
-var newComponent = Vue.component('componentName',{
-    mixins:[plekan.plekanComponentMixin],
-    data:function () {
-        return {
-            DEFAULT_CONTENT : '<div contenteditable="true" >Hi I'am the most beatiful component</div>'
-        }   
-    },
-    template :'#customComponentTempate'
-})
-
-```
-
-
-You can set of the component info like this
-
-```
-var customComponents = [
-    {
-        info : {
-            "name"          : "componentName",
-            "group"         : "custom",
-            "thumbnail"     : "https://vuejs.org/images/logo.png"
+      var newComponent = Vue.component('custom',{
+        mixins:[plekan.plekanComponentMixin],
+        data:function () {
+          return {
+            DEFAULT_CONTENT : '<div contenteditable="true" >Hi</div>'
+          } 
         },
-        component : newComponent / 
-    }
-]
+        template :'#custom'
+      })
 
-```
+      var customComponents = [
+        {
+          info : {
+            "name"      : "xx",
+            "group"     : "image",
+            "thumbnail"   : "https://vuejs.org/images/logo.png"
+          },
+          component : newComponent 
+        }
+      ]
 
-Then you can pass plekan this components 
 
-```
-import {plekan} from 'plekan'
+      Vue.use(plekan.plekan,{
+        defaultLanguage : "tr",
+        languages : ["tr","en"],
+        customComponents:customComponents,
+        modules:plekanmodules,
+        }
+      })
 
-Vue.use(plekan.plekan,{ //or  plekan
-  .....
-  customComponents:customComponents,
-  ....
-})
 ```
 
 
@@ -133,6 +159,7 @@ Checkout example on code
 
 ___
 
+###Specail buttons
 
 Now , you can create special buttons , before see [Options](Options)
 
