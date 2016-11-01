@@ -10,6 +10,7 @@ Vue.use(plekan,{
   customComponents:[]
   rows : [] // see [rows](Concept#row-object) 
   exceptButtons : {}, // not Yet
+  thumbnailPath:"",
   plekanEvent: {
     onAdd : () => {},
     onDelete : () => {},
