@@ -5,8 +5,6 @@ ___
 
 You can install the plekan any way. 
 
-Install then take 3 object of plekan. Checkout objects :  [understand core concept](concept.md)
-
 
 First option via **npm**
 
@@ -32,6 +30,11 @@ bower i plekan
 
 Now ready to use :)
 
-If you use the plugin in html file such as script tag. You can access the global plekan variable
+If you use the plugin in html file such as script tag. You can access the global plekan variable.
 
 See more : [Example](example)
+
+
+Plekan in comes with a 100 compoents, if you want to be filter.
+
+Install then take 3 object of plekan. Checkout objects :  [understand core concept](concept)
