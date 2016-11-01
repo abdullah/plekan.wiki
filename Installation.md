@@ -12,21 +12,6 @@ First option via **npm**
 npm i plekan --save
 ```
 
-With bower **not yet**
-
-```
-bower i plekan
-```
-
-
-
-```
-<link rel=stylesheet href="path/plekan.css">
-...
-<script src="path/vue.js"></script>
-<script src="path/plekan.js"></script>
-<script src="path/plekanmodules.js"></script>
-```
 
 Now ready to use :)
 
