@@ -14,6 +14,12 @@ You will get three different instances of plekan object.
 
 * **plekanComponentMixin** : In some cases you want to write to custom components outside `plekanModules` . You can use this object.
 
+plekanComponentMixin give you a many properties for component.
+
+See detail [code](https://github.com/abdullah/plekan/blob/master/src/core/mixin.js#L1) 
+
+
+
 ___
 
 ####Row Object

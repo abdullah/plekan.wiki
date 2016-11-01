@@ -1,8 +1,9 @@
 ### Set the row object 
 
+If you have before created rows, you can pass with two different way.
 
 
-Option 1 - Static  
+Option 1 - Static way
 
 ```
 Vue.use(plekan,{
@@ -13,13 +14,16 @@ Vue.use(plekan,{
 
 ```
 
-Option 2 - Dynamic
+Option 2 - Dynamic way
 
 ```
 <plekan :rows="rows"></plekan>
 ```
 
 See [Dynamic props](https://vuejs.org/guide/components.html#Dynamic-Props)
+
+Then, you can watch every changes via [event](Events).
+
 
 ####Custom components 
 
@@ -67,6 +71,10 @@ Via Vue template
 ```
 
 You need to `plekanComponentMixin` for write custom component. This mixin handles  - when update component html, which language is preview e.g. instead of yourself.
+
+**Updated** method is a helpfull for extra fields of row.
+
+If you have a any problem about **me**, **displayLanguage** ? Check [Concept](Concept) 
 
 
 
