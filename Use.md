@@ -44,7 +44,7 @@ new Vue({
 
 ```
 
-You can implement plekan in this way. If you register the  ```plekan.editor``` then you can access as global ```<plekan></plekan>``` then this point you can put it any place.
+You can implement plekan in this way. If you register the  ```plekan.editor``` then you can access as global ```<plekan></plekan>``` components, then this point you can put it any place.
 
 Chekout more [Options](Options)
 
