@@ -16,7 +16,7 @@ Welcome to the plekan wiki!
 
 
 
-[Understand Core Concept](Concept)
-[See Options](Options)
+- [Understand Core Concept](Concept)
+- [See Options](Options)
 
 
