@@ -20,6 +20,6 @@ If you use the plugin in html file such as script tag. You can access the global
 See more : [Example](example)
 
 
-Plekan in comes with a 100 compoents, if you want to be filter.
+Plekan in comes with a ~~100~~ compoents, if you want to be filter.
 
 Install then take 3 object of plekan. Checkout objects :  [understand core concept](concept)
