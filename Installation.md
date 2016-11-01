@@ -34,4 +34,4 @@ Now ready to use :)
 
 If you use the plugin in html file such as script tag. You can access the global plekan variable
 
-See more : [Example](example.md)
+See more : [Example](example)
