@@ -1,6 +1,6 @@
 Welcome to the plekan wiki!
 
-###Plekan is a agile and scaleble content builder.
+###Plekan is a agile and scaleble content builder for Vue.js 2.x.
 
 #####Features
 
