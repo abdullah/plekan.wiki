@@ -7,8 +7,8 @@ You will get three different instances of plekan object.
 3. plekanModules
 
 
-* pelkan** :  This object contains core code for working of plekan.
-* plekanModules** : It's came with plekan being include module list. If you want to filter this object.
+* **pelkan** :  This object contains core code for working of plekan.
+* **plekanModules** : It's came with plekan being include module list. If you want to filter this object.
 
 >Note : Size not effected  by filter.
 
