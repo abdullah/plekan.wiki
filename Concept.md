@@ -14,7 +14,18 @@ You will get three different instances of plekan object.
 
 * **plekanComponentMixin** : In some cases you want to write to custom components outside `plekanModules` . You can use this object.
 
-plekanComponentMixin give you a many properties for component.
+plekanComponentMixin give you a many magic properties for component.
+
+- **store** -> global store
+- **index** -> index of row
+- **displayLanguage** -> current language
+- **me** -> return row
+
+You can use this variables for only access the **me.contents.fields** object.
+
+We will use the variables for writing a custom component [Example](Example)
+
+
 
 See detail [code](https://github.com/abdullah/plekan/blob/master/src/core/mixin.js#L1) 
 
