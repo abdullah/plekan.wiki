@@ -30,51 +30,47 @@ Then, you can watch every changes via [event](Events).
 Via Vue template
 
 ```
-   <template>
-    <div class="plekan" v-html="content"></div>
-   </template>
+ <template>
+  <div class="plekan-template" v-html="content" contenteditable="true"></div>
+</template>
 
-   <script>
-     import {mixinComponent} from 'plekan'
+<script>
+  import mixinComponent from 'core/mixin'
 
-     var DEFAULT_CONTENT = `
-     <div class="plekan-clearfix">
-       <h2 contenteditable="true" class="twocloumn-title">Title</h2>
-         <div contenteditable="true" class="twocloumn-text">
-           <p>Lorem ipsum dolor sit amet</p>
-         </div>
-         <div class="plekan-row">
-           <div class="plekan-xs-6">
-             <img src="http://scitechdaily.com/images/Universe-Collide_01.jpg" />
-           </div>
-           <div class="plekan-xs-6" contenteditable="true">
-             <p>
-               Lorem ipsum dolor sit amet, consectetur adipisicing elit, s
-             </p>
-           </div>
-         </div>
-     </div>
-     `
-     export default {
-       mixins:[ mixinComponent ],
-       data () {
-         return {
-           DEFAULT_CONTENT : DEFAULT_CONTENT
-         }
-       },
-       updated(){
-         this.me.contents[this.displayLanguage]
-           .fields["src"] = this.$el.querySelector('img').src
-       }
-     }
-   </script>
+  var DEFAULT_CONTENT = `<section class="plekan-module-1">
+        <div class="plekan-xs-12 plekan-sm-12 plekan-md-12 plekan-lg-12">
+          <div class="p-text-center">
+            <h2>I LOVE <small>plekan</small></h2>
+            <hr>
+          </div>
+          <h1 class="p-text-center">Did you like it?</h1>
+        </div>
+      </section>`
+
+  export default {
+    mixins:[ mixinComponent ],
+    data () {
+      return {
+        DEFAULT_CONTENT : DEFAULT_CONTENT
+      }
+    },
+    /**
+     * *
+     * This method contains a magic variable
+     */
+    updated(){
+     this.me.contents[this.displayLanguage]
+       .fields["src"] = this.$el.querySelector('img').src
+    }
+  }
+</script>
 ```
 
 You need to `plekanComponentMixin` for write custom component. This mixin handles  - when update component html, which language is preview e.g. instead of yourself.
 
 **Updated** method is a helpfull for extra fields of row.
 
-If you have a any problem about **me**, **displayLanguage** ? Check [Concept](Concept) 
+If you have a any idea about **me**, **displayLanguage** ? Check [Concept](Concept) 
 
 
 
