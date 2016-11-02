@@ -1,22 +1,23 @@
-### Set the row object 
+## Set the row object 
 
 If you have before created rows, you can pass with two different way.
 
 
 Option 1 - Static way
 
-```
+```javascript
+
 Vue.use(plekan,{
  ....
  rows: rows
  ....
- })
+})
 
 ```
 
 Option 2 - Dynamic way
 
-```
+```html
 <plekan :rows="rows"></plekan>
 ```
 
@@ -24,8 +25,10 @@ See [Dynamic props](https://vuejs.org/guide/components.html#Dynamic-Props)
 
 Then, you can watch every changes via [event](Events).
 
+___
 
-####Custom components 
+
+##Custom components 
 
 You need to `plekanComponentMixin` for write custom component. This mixin handles  - when update component html, which language is preview e.g. instead of yourself.
 
@@ -34,7 +37,7 @@ Via Vue template
 
 **custom.vue**
 
-```
+```html
  <template>
   <div class="plekan-template" v-html="_content" contenteditable="true"></div>
 </template>
@@ -75,7 +78,7 @@ Via Vue template
 
 Now we can register our component.
 
-```
+```javascript
 
 //Then you can register this component
 
@@ -116,7 +119,7 @@ If you have a any idea about **me**, **displayLanguage** ? Check [Concept](Conce
 ####Via HTML template
 
 
-```
+```html
     <script  type="text/x-template" id="custom">
        <div class="twocloumn" v-html="_content"></div>
     </script>
@@ -155,7 +158,7 @@ If you have a any idea about **me**, **displayLanguage** ? Check [Concept](Conce
         modules:plekanmodules,
         }
       })
-
+  </script>
 ```
 
 
@@ -172,7 +175,7 @@ Now , you can create special buttons , before see [Options](Options)
 This buttons will show under the plekan content area . 
 You can access and change your buttons on run time.
 
-```
+```javascript
 ....
   plekan_buttons : { // Special buttons 
     save : {
@@ -192,3 +195,47 @@ You can access and change your buttons on run time.
   }
 ....
 ```
+
+___
+
+##Custom editor buttons
+
+Some case you want to  add specail buttons.
+
+```javascript
+
+Vue.use(plekan,{
+.....
+  customEditorButtons:[
+    {
+      type : 'stable',
+      class : 'fa fa-code',
+      callback (target,exec,selo,sel) {
+        // open modal or change any then 
+        execCommand('bold',null)
+      }
+    }
+  ]
+  ....
+})
+
+```
+
+Properties and means
+
+- **type :**  'stable' (left slide buttons group) or 'dynamic' 
+- **class :** buttons css class
+- **value :** exec command value 
+
+```javascript
+target : <DOM-TARGET>,
+execCommand : (cmd,value)
+selection : selo object reference to window.selection , 
+savedSelection : Selection text node
+
+```
+
+See more [selo](https://github.com/abdullah/selo)
+
+>Note : You must use the `execCommand` function for exec because we are handle it any operation before exec, see more detail on  [code](https://github.com/abdullah/plekan/blob/master/src/helper/index.js#L51)
+
