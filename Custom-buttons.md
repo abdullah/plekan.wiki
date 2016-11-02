@@ -30,9 +30,11 @@ Properties and means
 ```javascript
 target : <DOM-TARGET>,
 execCommand : (cmd,value)
-selection : selo object reference to window.selection , // see more  [selo](https://github.com/abdullah/selo)
+selection : selo object reference to window.selection , 
 savedSelection : Selection text node
 
 ```
+
+See more [selo](https://github.com/abdullah/selo)
 
 >Note : You must use the `execCommand` function for exec because we are handle it any operation before exec, see more detail on  [code](https://github.com/abdullah/plekan/blob/master/src/helper/index.js#L51)
