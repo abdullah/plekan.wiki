@@ -196,6 +196,14 @@ You can access and change your buttons on run time.
 ....
 ```
 
+For example on runtime access the special button
+
+```javascript
+this.$plekan_buttons.save.callback =  (rows) => {
+    // Do this
+}
+```
+
 ___
 
 ##Custom editor buttons
@@ -205,7 +213,7 @@ Some case you want to  add specail buttons.
 ```javascript
 
 Vue.use(plekan,{
-.....
+//.....
   customEditorButtons:[
     {
       type : 'stable',
@@ -216,7 +224,7 @@ Vue.use(plekan,{
       }
     }
   ]
-  ....
+//....
 })
 
 ```

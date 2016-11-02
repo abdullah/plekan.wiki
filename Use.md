@@ -46,5 +46,6 @@ new Vue({
 
 You can implement plekan in this way. If you register the  ```plekan.editor``` then you can access as global ```<plekan></plekan>``` components, then this point you can put it any place.
 
-Chekout more [Options](Options)
+Chekout more options [Options](Options)
+Chekout more example [Example](Example)
 
