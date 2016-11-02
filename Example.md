@@ -27,6 +27,9 @@ Then, you can watch every changes via [event](Events).
 
 ####Custom components 
 
+You need to `plekanComponentMixin` for write custom component. This mixin handles  - when update component html, which language is preview e.g. instead of yourself.
+
+
 Via Vue template
 
 **custom.vue**
@@ -68,7 +71,11 @@ Via Vue template
 </script>
 
 
-/*********************************************/
+```
+
+Now we can register our component.
+
+```
 
 //Then you can register this component
 
@@ -99,7 +106,7 @@ Vue.use(plekan,{
 
 ```
 
-You need to `plekanComponentMixin` for write custom component. This mixin handles  - when update component html, which language is preview e.g. instead of yourself.
+
 
 **Updated** method is a helpfull for extra fields of row.
 

@@ -11,6 +11,7 @@ Vue.use(plekan,{
   rows : [] // see [rows](Concept#row-object) 
   exceptButtons : {}, // not Yet
   thumbnailPath:"",
+  customEditorButtons:[],
   plekanEvent: {
     onAdd : () => {},
     onDelete : () => {},
