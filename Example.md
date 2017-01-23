@@ -90,21 +90,21 @@ import customComponent from 'customComponent.vue'
 var newComponent = Vue.component('custom',customComponent)
 
 var customComponents = [
-  {
-    info : {
-      "name"      : "custom",
-      "group"     : "custom",
-      "thumbnail"   : "https://vuejs.org/images/logo.png"
-    },
-    component : newComponent 
-  }
+   {
+    name:"plekanmodule1",
+    group:"text",
+    thumbnail:"plekanmodule1.png",
+    context:newComponent,
+   }
 ]
 
 Vue.use(plekan,{
   defaultLanguage : "en",
   languages : ["en","tr"],
-  modules:plekanModules,
-  customComponents:customComponents,
+  modules: [
+    ...plekanModules,
+    ...customComponents
+  ],
 })
 
 ```
@@ -142,7 +142,7 @@ If you have a any idea about **me**, **displayLanguage** ? Check [Concept](Conce
       var customComponents = [
         {
           info : {
-            "name"      : "xx",
+            "name"      : "awesomecomponent",
             "group"     : "image",
             "thumbnail"   : "https://vuejs.org/images/logo.png"
           },
@@ -155,7 +155,10 @@ If you have a any idea about **me**, **displayLanguage** ? Check [Concept](Conce
         defaultLanguage : "tr",
         languages : ["tr","en"],
         customComponents:customComponents,
-        modules:plekanmodules,
+        modules: [
+            ...plekanModules,
+            ...customComponents
+          ],
         }
       })
   </script>
